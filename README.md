@@ -5,3 +5,6 @@ Seemingly a "ZAP" Exploit as I've named it that can be executed on any major lap
 
 
 An example image of the Intel IME Chip In a Machine ⬆️
+
+The Chip Seemingly is exposed on some devices more then others, an intresting design choice which may reveal a lack of communciation between the to.
+
